@@ -675,12 +675,14 @@ public final class CannonballScene: SKScene {
             awardedMasterGunner = true
             SoundEngine.shared.playMilestone()
             model.showToast(String(localized: "MASTER GUNNER RANK! (3,000 PTS)"))
+            GameCenterManager.shared.unlockAchievement(GameCenterManager.achievementMasterGunnerID)
         }
 
         if !awardedShock && model.score >= 10000 {
             awardedShock = true
             SoundEngine.shared.playMilestone()
             model.showToast(String(localized: "10,000 PTS! CAPTAIN BLACKPOWDER IS SHOCKED!"))
+            GameCenterManager.shared.unlockAchievement(GameCenterManager.achievementShockCaptainID)
         }
     }
 
@@ -728,6 +730,8 @@ public final class CannonballScene: SKScene {
                 if model.barrelsCount <= 0 {
                     model.phase = .gameOver
                     SoundEngine.shared.playGameOver()
+                    model.recordFinalScore()
+                    GameCenterManager.shared.submitScore(model.score, captainMode: model.captainMode)
                 } else {
                     prepareWave(max(0, waveIndex - 1))
                     model.phase = .ready

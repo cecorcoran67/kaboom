@@ -1,6 +1,22 @@
 import Foundation
 import Combine
 
+public struct HighScoreEntry: Codable, Identifiable, Equatable {
+    public let id: UUID
+    public let score: Int
+    public let wave: Int
+    public let captainMode: Bool
+    public let date: Date
+
+    public init(id: UUID = UUID(), score: Int, wave: Int, captainMode: Bool, date: Date = Date()) {
+        self.id = id
+        self.score = score
+        self.wave = wave
+        self.captainMode = captainMode
+        self.date = date
+    }
+}
+
 public enum GamePhase: Equatable {
     case title
     case ready
@@ -37,6 +53,7 @@ public final class GameModel: ObservableObject {
     @Published public var phase: GamePhase = .title
     @Published public var score: Int = 0
     @Published public var highScore: Int = UserDefaults.standard.integer(forKey: "cannonball_cove_high_score")
+    @Published public var topScores: [HighScoreEntry] = []
     @Published public var waveGroup: Int = 1
     @Published public var shotsRemaining: Int = 10
     @Published public var totalShotsInWave: Int = 10
@@ -61,13 +78,94 @@ public final class GameModel: ObservableObject {
     public var onMuteToggled: ((Bool) -> Void)?
 
     private var toastTask: Task<Void, Never>?
+    private let highScoreKey = "cannonball_cove_high_score"
+    private let topScoresKey = "cannonball_cove_top5_scores"
 
-    public init() {}
+    public init() {
+        syncHighScoreFromCloud()
+        NotificationCenter.default.addObserver(
+            forName: NSUbiquitousKeyValueStore.didChangeExternallyNotification,
+            object: NSUbiquitousKeyValueStore.default,
+            queue: .main
+        ) { [weak self] _ in
+            Task { @MainActor in self?.syncHighScoreFromCloud() }
+        }
+        NSUbiquitousKeyValueStore.default.synchronize()
+    }
+
+    private func decodeScores(_ data: Data?) -> [HighScoreEntry] {
+        guard let data, let list = try? JSONDecoder().decode([HighScoreEntry].self, from: data) else {
+            return []
+        }
+        return list
+    }
+
+    private func persistTopScores(_ list: [HighScoreEntry]) {
+        if let data = try? JSONEncoder().encode(list) {
+            UserDefaults.standard.set(data, forKey: topScoresKey)
+            NSUbiquitousKeyValueStore.default.set(data, forKey: topScoresKey)
+        }
+        if let best = list.first?.score, best > highScore {
+            highScore = best
+            UserDefaults.standard.set(best, forKey: highScoreKey)
+            NSUbiquitousKeyValueStore.default.set(Int64(best), forKey: highScoreKey)
+        }
+        NSUbiquitousKeyValueStore.default.synchronize()
+    }
+
+    public func syncHighScoreFromCloud() {
+        let localList = decodeScores(UserDefaults.standard.data(forKey: topScoresKey))
+        let cloudList = decodeScores(NSUbiquitousKeyValueStore.default.data(forKey: topScoresKey))
+
+        // Merge & deduplicate by ID, sort descending, keep Top 5
+        var byID: [UUID: HighScoreEntry] = [:]
+        for item in localList + cloudList {
+            byID[item.id] = item
+        }
+        let merged = byID.values
+            .sorted { $0.score != $1.score ? $0.score > $1.score : $0.date > $1.date }
+            .prefix(5)
+        topScores = Array(merged)
+
+        let localBest = UserDefaults.standard.integer(forKey: highScoreKey)
+        let cloudBest = Int(NSUbiquitousKeyValueStore.default.longLong(forKey: highScoreKey))
+        let listBest = topScores.first?.score ?? 0
+        let best = max(highScore, max(listBest, max(localBest, cloudBest)))
+        if best != highScore {
+            highScore = best
+        }
+        if best > localBest {
+            UserDefaults.standard.set(best, forKey: highScoreKey)
+        }
+        if best > cloudBest {
+            NSUbiquitousKeyValueStore.default.set(Int64(best), forKey: highScoreKey)
+        }
+        if !topScores.isEmpty && (localList != topScores || cloudList != topScores) {
+            persistTopScores(topScores)
+        }
+    }
+
+    public func recordFinalScore() {
+        guard score > 0 else { return }
+        let entry = HighScoreEntry(
+            score: score,
+            wave: maxWaveReached,
+            captainMode: captainMode,
+            date: Date()
+        )
+        var combined = topScores
+        combined.append(entry)
+        combined.sort { $0.score != $1.score ? $0.score > $1.score : $0.date > $1.date }
+        topScores = Array(combined.prefix(5))
+        persistTopScores(topScores)
+    }
 
     public func updateHighScoreIfNeeded() {
         if score > highScore {
             highScore = score
-            UserDefaults.standard.set(highScore, forKey: "cannonball_cove_high_score")
+            UserDefaults.standard.set(highScore, forKey: highScoreKey)
+            NSUbiquitousKeyValueStore.default.set(Int64(highScore), forKey: highScoreKey)
+            NSUbiquitousKeyValueStore.default.synchronize()
         }
     }
 

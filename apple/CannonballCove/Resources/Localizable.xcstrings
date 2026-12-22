@@ -1,2782 +1,2873 @@
 {
-  "sourceLanguage" : "en",
-  "strings" : {
-    "10,000 PTS! CAPTAIN BLACKPOWDER IS SHOCKED!" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "10.000 PKT! KÄPT'N SCHWARZPULVER IST SCHOCKIERT!"
+  "sourceLanguage": "en",
+  "version": "1.0",
+  "strings": {
+    "SCORE": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SCORE"
           }
         },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "10,000 PTS! CAPTAIN BLACKPOWDER IS SHOCKED!"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PTS"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "¡10.000 PTS! ¡EL CAPITÁN PÓLVORA ESTÁ EN SHOCK!"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SCORE"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "10 000 PTS ! LE CAPITAINE EST STUPÉFAIT !"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PKT"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "10,000点！黒火薬船長もびっくり！"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "スコア"
           }
         },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "10.000 PTS! O CAPITÃO PÓLVORA ESTÁ CHOCADO!"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PTS"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "10.000 PTS! O CAPITÃO PÓLVORA ESTÁ CHOCADO!"
-          }
-        }
-      }
-    },
-    "AAAHH..." : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "AAAHH..."
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "AAAHH..."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "AAAHH..."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "AAAHH..."
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ふぅ〜…"
-          }
-        },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "AAAHH..."
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "AAAHH..."
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PTS"
           }
         }
       }
     },
-    "ABANDON SHIP!" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ALLE VON BORD!"
+    "HIGH": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HIGH"
           }
         },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ABANDON SHIP!"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RÉCORD"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "¡ABANDONEN EL BARCO!"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RECORD"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ABANDONNEZ LE NAVIRE !"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BEST"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "総員退艦！"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ハイ"
           }
         },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ABANDONAR O NAVIO!"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RECORDE"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ABANDONAR O NAVIO!"
-          }
-        }
-      }
-    },
-    "ACTIVE" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "AKTIV"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ACTIVE"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ACTIVO"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ACTIF"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "出航中"
-          }
-        },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ATIVO"
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ATIVO"
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RECORDE"
           }
         }
       }
     },
-    "ALL HANDS ON DECK" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ALLE MANN AN DECK"
+    "W": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "W"
           }
         },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ALL HANDS ON DECK"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "TODOS A CUBIERTA"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "V"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "TOUT LE MONDE SUR LE PONT"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "W"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "総員甲板へ"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "波"
           }
         },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "TODOS NO CONVÉS"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "TODOS NO CONVÉS"
-          }
-        }
-      }
-    },
-    "BELAY THAT!" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "STOPP!"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "BELAY THAT!"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "¡ALTO AHÍ!"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "HALTE-LÀ !"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "待った！"
-          }
-        },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "PARE AÍ!"
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "PARE AÍ!"
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O"
           }
         }
       }
     },
-    "Bluetooth Controller" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bluetooth-Controller"
+    "WAVE": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WAVE"
           }
         },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bluetooth Controller"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OLEADA"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mando Bluetooth"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "VAGUE"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Manette Bluetooth"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WELLE"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bluetoothコントローラー"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ウェーブ"
           }
         },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Controle Bluetooth"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ONDA"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Controle Bluetooth"
-          }
-        }
-      }
-    },
-    "Bluetooth Controller: %@" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bluetooth-Controller: %@"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bluetooth Controller: %@"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mando Bluetooth: %@"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Manette Bluetooth : %@"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bluetoothコントローラー: %@"
-          }
-        },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Controle Bluetooth: %@"
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Controle Bluetooth: %@"
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ONDA"
           }
         }
       }
     },
-    "BLUETOOTH PAD" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "BT-GAMEPAD"
+    "FINAL": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FINAL"
           }
         },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "BLUETOOTH PAD"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FINAL"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "MANDO BT"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FINAL"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "MANETTE BT"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ENDPKT"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "BTパッド"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最終"
           }
         },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "CONTROLE BT"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FINAL"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "CONTROLE BT"
-          }
-        }
-      }
-    },
-    "CANNONBALL COVE" : {
-
-    },
-    "CAPTAIN" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "KAPITÄN"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "CAPTAIN"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "CAPITÁN"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "CAPITAINE"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "船長"
-          }
-        },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "CAPITÃO"
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "CAPITÃO"
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FINAL"
           }
         }
       }
     },
-    "Captain Mode (Narrow Barrels)" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kapitänsmodus (Schmale Fässer)"
+    "DOUSED": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DOUSED"
           }
         },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Captain Mode (Narrow Barrels)"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "APAGADAS"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Modo Capitán (Barriles estrechos)"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ÉTEINTS"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mode Capitaine (Tonneaux étroits)"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GELÖSCHT"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "船長モード（狭い水樽）"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "消火数"
           }
         },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Modo Capitão (Barris estreitos)"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "APAGADAS"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Modo Capitão (Barris estreitos)"
-          }
-        }
-      }
-    },
-    "CAPTAIN MODE: NARROW BARRELS" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "KAPITÄNSMODUS: SCHMALE FÄSSER"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "CAPTAIN MODE: NARROW BARRELS"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "MODO CAPITÁN: BARRILES ESTRECHOS"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "MODE CAPITAINE : TONNEAUX ÉTROITS"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "船長モード：狭い水樽"
-          }
-        },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "MODO CAPITÃO: BARRIS ESTREITOS"
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "MODO CAPITÃO: BARRIS ESTREITOS"
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "APAGADAS"
           }
         }
       }
     },
-    "CLICK, PRESS SPACE, OR BUTTON A TO SKIP" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "KLICK, LEERTASTE ODER A ZUM ÜBERSPRINGEN"
+    "SAILOR": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SAILOR"
           }
         },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "CLICK, PRESS SPACE, OR BUTTON A TO SKIP"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MARINERO"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "HAZ CLIC, PULSA ESPACIO O A PARA SALTAR"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MATELOT"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "CLIQUEZ, ESPACE OU BOUTON A POUR PASSER"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MATROSE"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "クリック・スペース・Aボタンでスキップ"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "水兵"
           }
         },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "CLIQUE, ESPAÇO OU BOTÃO A PARA PULAR"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MARUJO"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "CLIQUE, ESPAÇO OU BOTÃO A PARA PULAR"
-          }
-        }
-      }
-    },
-    "Click, press Space, or press Controller A to launch" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Klicke, drücke Leertaste oder Taste A zum Starten"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Click, press Space, or press Controller A to launch"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Haz clic, pulsa Espacio o el botón A para lanzar"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cliquez, appuyez sur Espace ou sur le bouton A pour lancer"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "クリック、スペースキー、またはAボタンで発進"
-          }
-        },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Clique, pressione Espaço ou o botão A para lançar"
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Clique, pressione Espaço ou o botão A para lançar"
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MARUJO"
           }
         }
       }
     },
-    "Done" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Fertig"
+    "CAPTAIN": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CAPTAIN"
           }
         },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Done"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CAPITÁN"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Listo"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CAPITAINE"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Terminé"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "KAPITÄN"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "完了"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "船長"
           }
         },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Concluído"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CAPITÃO"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Concluído"
-          }
-        }
-      }
-    },
-    "Douse Captain Blackpowder's flaming cannonballs with your water barrels! Earn a barrel back every 1,000 pts." : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lösche die brennenden Kanonenkugeln von Käpt'n Schwarzpulver mit deinen Wasserfässern! Alle 1.000 Pkt. gibt es ein Fass zurück."
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Douse Captain Blackpowder's flaming cannonballs with your water barrels! Earn a barrel back every 1,000 pts."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "¡Apaga las balas de cañón en llamas del Capitán Pólvora con tus barriles de agua! Recupera un barril cada 1.000 pts."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Éteignez les boulets enflammés du Capitaine Poudre-Noire avec vos tonneaux d'eau ! Gagnez un tonneau tous les 1 000 pts."
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "黒火薬船長が落とす炎の砲弾を水樽で消火しよう！1,000点ごとに水樽を1つ回復！"
-          }
-        },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Apague as balas de canhão em chamas do Capitão Pólvora com seus barris de água! Ganhe um barril de volta a cada 1.000 pts."
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Apague as balas de canhão em chamas do Capitão Pólvora com seus barris de água! Ganhe um barril de volta a cada 1.000 pts."
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CAPITÃO"
           }
         }
       }
     },
-    "DOUSED" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "GELÖSCHT"
+    "ACTIVE": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ACTIVE"
           }
         },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "DOUSED"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ACTIVO"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "APAGADAS"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ACTIF"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ÉTEINTS"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AKTIV"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "消火数"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "出航中"
           }
         },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "APAGADAS"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ATIVO"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "APAGADAS"
-          }
-        }
-      }
-    },
-    "EXTRA WATER BARREL EARNED!" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "EXTRA-WASSERFASS ERHALTEN!"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "EXTRA WATER BARREL EARNED!"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "¡BARRIL DE AGUA EXTRA GANADO!"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "TONNEAU D'EAU BONUS GAGNÉ !"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ボーナス水樽を獲得！"
-          }
-        },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "BARRIL DE ÁGUA EXTRA CONQUISTADO!"
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "BARRIL DE ÁGUA EXTRA CONQUISTADO!"
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ATIVO"
           }
         }
       }
     },
-    "FINAL" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ENDPKT"
+    "LAUNCH": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LAUNCH"
           }
         },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "FINAL"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LANZAR"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "FINAL"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LANCER"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "FINAL"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "START"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "最終"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "発進"
           }
         },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "FINAL"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LANÇAR"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "FINAL"
-          }
-        }
-      }
-    },
-    "GAME OVER" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "SPIEL VORBEI"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "GAME OVER"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "FIN DEL JUEGO"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "PARTIE TERMINÉE"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ゲームオーバー"
-          }
-        },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "FIM DE JOGO"
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "FIM DE JOGO"
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LANÇAR"
           }
         }
       }
     },
-    "GLUB GLUB!" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "GLUCK GLUCK!"
+    "SAIL": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SAIL"
           }
         },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "GLUB GLUB!"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ZARPAR"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "¡GLUB, GLUB!"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "VOGUER"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "GLOUGLOU !"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SEGELN"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ゴボゴボ！"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "出航"
           }
         },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "GLUB GLUB!"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ZARPAR"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "GLUB GLUB!"
-          }
-        }
-      }
-    },
-    "HAR HAR!" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "HAR HAR!"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "HAR HAR!"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "¡JA, JA!"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "HAR HAR !"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ガハハ！"
-          }
-        },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "RÁ RÁ!"
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "RÁ RÁ!"
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ZARPAR"
           }
         }
       }
     },
-    "HIGH" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "BEST"
+    "SET SAIL": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SET SAIL"
           }
         },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "HIGH"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ZARPAR"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "RÉCORD"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "METTRE LES VOILES"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "RECORD"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "IN SEE STECHEN"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ハイ"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "出航する"
           }
         },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "RECORDE"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ZARPAR"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "RECORDE"
-          }
-        }
-      }
-    },
-    "HOT! HOT! HOT!" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "HEISS! HEISS!"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "HOT! HOT! HOT!"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "¡QUEMA! ¡QUEMA!"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "CHAUD ! CHAUD !"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "アチチチッ！"
-          }
-        },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "QUENTE! QUENTE!"
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "QUENTE! QUENTE!"
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ZARPAR"
           }
         }
       }
     },
-    "INTERMISSION" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ZWISCHENSPIEL"
+    "SAIL AGAIN": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SAIL AGAIN"
           }
         },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "INTERMISSION"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ZARPAR DE NUEVO"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "INTERMEDIO"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "REPARTIR EN MER"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ENTRACTE"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "NOCHMAL SEGELN"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "幕間劇"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "もう一度出航"
           }
         },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "INTERLÚDIO"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ZARPAR DE NOVO"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "INTERLÚDIO"
-          }
-        }
-      }
-    },
-    "INTERMISSION — ACT I: THE GIANT CANNONBALL" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ZWISCHENSPIEL — AKT I: DIE RIESENKUGEL"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "INTERMISSION — ACT I: THE GIANT CANNONBALL"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "INTERMEDIO — ACTO I: LA BALA GIGANTE"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ENTRACTE — ACTE I : LE BOULET GÉANT"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "幕間劇 — 第一幕：巨大砲弾"
-          }
-        },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "INTERLÚDIO — ATO I: A BALA GIGANTE"
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "INTERLÚDIO — ATO I: A BALA GIGANTE"
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ZARPAR DE NOVO"
           }
         }
       }
     },
-    "INTERMISSION — ACT II: GEYSER BACKFIRE" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ZWISCHENSPIEL — AKT II: GEYSIR-RÜCKSCHLAG"
+    "RESUME": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RESUME"
           }
         },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "INTERMISSION — ACT II: GEYSER BACKFIRE"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "REANUDAR"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "INTERMEDIO — ACTO II: ¡GÉISER SORPRESA!"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "REPRENDRE"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ENTRACTE — ACTE II : GEYSER RETOUR DE FLAMME"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FORTSETZEN"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "幕間劇 — 第二幕：水柱の逆襲"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "再開する"
           }
         },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "INTERLÚDIO — ATO II: GÊISER SURPRESA"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RETOMAR"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "INTERLÚDIO — ATO II: GÊISER SURPRESA"
-          }
-        }
-      }
-    },
-    "INTERMISSION — ACT III: HOT FOOT!" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ZWISCHENSPIEL — AKT III: HEISSE SOHLEN!"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "INTERMISSION — ACT III: HOT FOOT!"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "INTERMEDIO — ACTO III: ¡PIES ARDIENDO!"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ENTRACTE — ACTE III : CHAUD AUX PIEDS !"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "幕間劇 — 第三幕：アチチ足！"
-          }
-        },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "INTERLÚDIO — ATO III: PÉ QUENTE!"
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "INTERLÚDIO — ATO III: PÉ QUENTE!"
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RETOMAR"
           }
         }
       }
     },
-    "KEYBOARD / MOUSE" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "TASTATUR / MAUS"
+    "PAUSED": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PAUSED"
           }
         },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "KEYBOARD / MOUSE"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PAUSA"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "TECLADO / RATÓN"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PAUSE"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "CLAVIER / SOURIS"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PAUSE"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "キーボード / マウス"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "一時停止"
           }
         },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "TECLADO / MOUSE"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PAUSADO"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "TECLADO / MOUSE"
-          }
-        }
-      }
-    },
-    "LAUNCH" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "START"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "LAUNCH"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "LANZAR"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "LANCER"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "発進"
-          }
-        },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "LANÇAR"
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "LANÇAR"
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PAUSADO"
           }
         }
       }
     },
-    "MASTER GUNNER RANK! (3,000 PTS)" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "RANG MEISTERKANONIER! (3.000 PKT)"
+    "GAME OVER": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GAME OVER"
           }
         },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "MASTER GUNNER RANK! (3,000 PTS)"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FIN DEL JUEGO"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "¡RANGO MAESTRO ARTILLERO! (3.000 PTS)"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PARTIE TERMINÉE"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "RANG MAÎTRE CANONNIER ! (3 000 PTS)"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SPIEL VORBEI"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "マスター砲手ランク達成！(3,000点)"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ゲームオーバー"
           }
         },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "PATENTE MESTRE ARTILHEIRO! (3.000 PTS)"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FIM DE JOGO"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "PATENTE MESTRE ARTILHEIRO! (3.000 PTS)"
-          }
-        }
-      }
-    },
-    "MAX SPEED WAVE CLEARED!" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "MAXIMALGESCHWINDIGKEIT GEMEISTERT!"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "MAX SPEED WAVE CLEARED!"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "¡OLEADA A VELOCIDAD MÁXIMA SUPERADA!"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "VAGUE VITESSE MAX TERMINÉE !"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "最高速ウェーブをクリア！"
-          }
-        },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ONDA DE VELOCIDADE MÁXIMA CONCLUÍDA!"
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ONDA DE VELOCIDADE MÁXIMA CONCLUÍDA!"
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FIM DE JOGO"
           }
         }
       }
     },
-    "Mute Sound" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ton stummschalten"
+    "ALL HANDS ON DECK": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ALL HANDS ON DECK"
           }
         },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mute Sound"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TODOS A CUBIERTA"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Silenciar sonido"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TOUT LE MONDE SUR LE PONT"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Couper le son"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ALLE MANN AN DECK"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "サウンドをミュート"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "総員甲板へ"
           }
         },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Silenciar som"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TODOS NO CONVÉS"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Silenciar som"
-          }
-        }
-      }
-    },
-    "Pair any Xbox, PlayStation, 8BitDo, or Switch Pro Bluetooth controller in system settings — it activates automatically." : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kopple einen Xbox-, PlayStation-, 8BitDo- oder Switch-Pro-Bluetooth-Controller in den Systemeinstellungen – er wird automatisch aktiv."
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pair any Xbox, PlayStation, 8BitDo, or Switch Pro Bluetooth controller in system settings — it activates automatically."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Empareja cualquier mando Bluetooth de Xbox, PlayStation, 8BitDo o Switch Pro en los ajustes del sistema; se activa automáticamente."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Jumelez une manette Bluetooth Xbox, PlayStation, 8BitDo ou Switch Pro dans les réglages système — elle s'active automatiquement."
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Xbox・PlayStation・8BitDo・Switch ProなどのBluetoothコントローラーをシステム設定でペアリングすると自動で有効になります。"
-          }
-        },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Emparelhe qualquer controle Bluetooth Xbox, PlayStation, 8BitDo ou Switch Pro nos ajustes do sistema — ele ativa automaticamente."
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Emparelhe qualquer controle Bluetooth Xbox, PlayStation, 8BitDo ou Switch Pro nos ajustes do sistema — ele ativa automaticamente."
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TODOS NO CONVÉS"
           }
         }
       }
     },
-    "Pause Voyage" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Fahrt pausieren"
+    "BELAY THAT!": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BELAY THAT!"
           }
         },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pause Voyage"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¡ALTO AHÍ!"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pausar travesía"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HALTE-LÀ !"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mettre en pause"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "STOPP!"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "航海を一時停止"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "待った！"
           }
         },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pausar viagem"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PARE AÍ!"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pausar viagem"
-          }
-        }
-      }
-    },
-    "PAUSED" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "PAUSE"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "PAUSED"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "PAUSA"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "PAUSE"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "一時停止"
-          }
-        },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "PAUSADO"
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "PAUSADO"
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PARE AÍ!"
           }
         }
       }
     },
-    "PRESS REMOTE CLICK OR BUTTON A TO SKIP" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "DRÜCKE REMOTE ODER TASTE A ZUM ÜBERSPRINGEN"
+    "SHIPWRECKED!": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SHIPWRECKED!"
           }
         },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "PRESS REMOTE CLICK OR BUTTON A TO SKIP"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¡NAUFRAGIO!"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "PULSA EL MANDO O BOTÓN A PARA SALTAR"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "NAUFRAGE !"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "APPUYEZ SUR LA TÉLÉCOMMANDE OU A POUR PASSER"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SCHIFFBRUCH!"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "リモコンまたはAボタンでスキップ"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "難破した！"
           }
         },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "PRESSIONE O CONTROLE OU BOTÃO A PARA PULAR"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "NAUFRÁGIO!"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "PRESSIONE O CONTROLE OU BOTÃO A PARA PULAR"
-          }
-        }
-      }
-    },
-    "Press Siri Remote Click or Controller A to launch" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Drücke die Siri Remote oder Taste A zum Starten"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Press Siri Remote Click or Controller A to launch"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pulsa el mando Siri Remote o el botón A para lanzar"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Appuyez sur la Siri Remote ou le bouton A pour lancer"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Siri Remoteをクリック、またはAボタンで発進"
-          }
-        },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pressione o Siri Remote ou o botão A para lançar"
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pressione o Siri Remote ou o botão A para lançar"
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "NAUFRÁGIO!"
           }
         }
       }
     },
-    "READY! POSITION YOUR BARRELS" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "BEREIT! FÄSSER POSITIONIEREN"
+    "Douse Captain Blackpowder's flaming cannonballs with your water barrels! Earn a barrel back every 1,000 pts.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Douse Captain Blackpowder's flaming cannonballs with your water barrels! Earn a barrel back every 1,000 pts."
           }
         },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "READY! POSITION YOUR BARRELS"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¡Apaga las balas de cañón en llamas del Capitán Pólvora con tus barriles de agua! Recupera un barril cada 1.000 pts."
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "¡LISTO! COLOCA TUS BARRILES"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Éteignez les boulets enflammés du Capitaine Poudre-Noire avec vos tonneaux d'eau ! Gagnez un tonneau tous les 1 000 pts."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "PRÊT ! PLACEZ VOS TONNEAUX"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lösche die brennenden Kanonenkugeln von Käpt'n Schwarzpulver mit deinen Wasserfässern! Alle 1.000 Pkt. gibt es ein Fass zurück."
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "準備OK！水樽を配置しよう"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "黒火薬船長が落とす炎の砲弾を水樽で消火しよう！1,000点ごとに水樽を1つ回復！"
           }
         },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "PRONTO! POSICIONE SEUS BARRIS"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apague as balas de canhão em chamas do Capitão Pólvora com seus barris de água! Ganhe um barril de volta a cada 1.000 pts."
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "PRONTO! POSICIONE SEUS BARRIS"
-          }
-        }
-      }
-    },
-    "RESUME" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "FORTSETZEN"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "RESUME"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "REANUDAR"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "REPRENDRE"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "再開する"
-          }
-        },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "RETOMAR"
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "RETOMAR"
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apague as balas de canhão em chamas do Capitão Pólvora com seus barris de água! Ganhe um barril de volta a cada 1.000 pts."
           }
         }
       }
     },
-    "Resume Voyage" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Fahrt fortsetzen"
+    "READY! POSITION YOUR BARRELS": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "READY! POSITION YOUR BARRELS"
           }
         },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Resume Voyage"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¡LISTO! COLOCA TUS BARRILES"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Reanudar travesía"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PRÊT ! PLACEZ VOS TONNEAUX"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Reprendre la traversée"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BEREIT! FÄSSER POSITIONIEREN"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "航海を再開"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "準備OK！水樽を配置しよう"
           }
         },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Retomar viagem"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PRONTO! POSICIONE SEUS BARRIS"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Retomar viagem"
-          }
-        }
-      }
-    },
-    "SAIL" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "SEGELN"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "SAIL"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ZARPAR"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "VOGUER"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "出航"
-          }
-        },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ZARPAR"
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ZARPAR"
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PRONTO! POSICIONE SEUS BARRIS"
           }
         }
       }
     },
-    "SAIL AGAIN" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "NOCHMAL SEGELN"
+    "Press Siri Remote Click or Controller A to launch": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Press Siri Remote Click or Controller A to launch"
           }
         },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "SAIL AGAIN"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pulsa el mando Siri Remote o el botón A para lanzar"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ZARPAR DE NUEVO"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appuyez sur la Siri Remote ou le bouton A pour lancer"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "REPARTIR EN MER"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Drücke die Siri Remote oder Taste A zum Starten"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "もう一度出航"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Siri Remoteをクリック、またはAボタンで発進"
           }
         },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ZARPAR DE NOVO"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pressione o Siri Remote ou o botão A para lançar"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ZARPAR DE NOVO"
-          }
-        }
-      }
-    },
-    "SAILOR" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "MATROSE"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "SAILOR"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "MARINERO"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "MATELOT"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "水兵"
-          }
-        },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "MARUJO"
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "MARUJO"
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pressione o Siri Remote ou o botão A para lançar"
           }
         }
       }
     },
-    "SAILOR MODE: STANDARD BARRELS" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "MATROSENMODUS: NORMALE FÄSSER"
+    "Click, press Space, or press Controller A to launch": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Click, press Space, or press Controller A to launch"
           }
         },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "SAILOR MODE: STANDARD BARRELS"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Haz clic, pulsa Espacio o el botón A para lanzar"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "MODO MARINERO: BARRILES NORMALES"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cliquez, appuyez sur Espace ou sur le bouton A pour lancer"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "MODE MATELOT : TONNEAUX NORMAUX"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Klicke, drücke Leertaste oder Taste A zum Starten"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "水兵モード：標準の水樽"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "クリック、スペースキー、またはAボタンで発進"
           }
         },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "MODO MARUJO: BARRIS PADRÃO"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clique, pressione Espaço ou o botão A para lançar"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "MODO MARUJO: BARRIS PADRÃO"
-          }
-        }
-      }
-    },
-    "SCORE" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "PKT"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "SCORE"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "PTS"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "SCORE"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "スコア"
-          }
-        },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "PTS"
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "PTS"
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clique, pressione Espaço ou o botão A para lançar"
           }
         }
       }
     },
-    "SET SAIL" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "IN SEE STECHEN"
+    "Tap anywhere or press Controller A to launch": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tap anywhere or press Controller A to launch"
           }
         },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "SET SAIL"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toca la pantalla o pulsa el botón A para lanzar"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ZARPAR"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Touchez l'écran ou appuyez sur le bouton A pour lancer"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "METTRE LES VOILES"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tippe irgendwohin oder drücke Taste A zum Starten"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "出航する"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "画面をタップ、またはAボタンで発進"
           }
         },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ZARPAR"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toque na tela ou pressione o botão A para lançar"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ZARPAR"
-          }
-        }
-      }
-    },
-    "Settings & Controls" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Einstellungen & Steuerung"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Settings & Controls"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ajustes y Controles"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Réglages et Commandes"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "設定と操作"
-          }
-        },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ajustes e Controles"
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ajustes e Controles"
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toque na tela ou pressione o botão A para lançar"
           }
         }
       }
     },
-    "SHIPWRECKED!" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "SCHIFFBRUCH!"
+    "Settings & Controls": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings & Controls"
           }
         },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "SHIPWRECKED!"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajustes y Controles"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "¡NAUFRAGIO!"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Réglages et Commandes"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "NAUFRAGE !"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Einstellungen & Steuerung"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "難破した！"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設定と操作"
           }
         },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "NAUFRÁGIO!"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajustes e Controles"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "NAUFRÁGIO!"
-          }
-        }
-      }
-    },
-    "SIRI REMOTE" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "SIRI REMOTE"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "SIRI REMOTE"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "SIRI REMOTE"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "SIRI REMOTE"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "SIRI REMOTE"
-          }
-        },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "SIRI REMOTE"
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "SIRI REMOTE"
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajustes e Controles"
           }
         }
       }
     },
-    "Tap anywhere or press Controller A to launch" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tippe irgendwohin oder drücke Taste A zum Starten"
+    "Bluetooth Controller": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bluetooth Controller"
           }
         },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tap anywhere or press Controller A to launch"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mando Bluetooth"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Toca la pantalla o pulsa el botón A para lanzar"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Manette Bluetooth"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Touchez l'écran ou appuyez sur le bouton A pour lancer"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bluetooth-Controller"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "画面をタップ、またはAボタンで発進"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bluetoothコントローラー"
           }
         },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Toque na tela ou pressione o botão A para lançar"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Controle Bluetooth"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Toque na tela ou pressione o botão A para lançar"
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Controle Bluetooth"
           }
         }
       }
     },
-    "TAP OR PRESS BUTTON A TO SKIP" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "TIPPE ODER DRÜCKE TASTE A ZUM ÜBERSPRINGEN"
+    "Bluetooth Controller: %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bluetooth Controller: %@"
           }
         },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "TAP OR PRESS BUTTON A TO SKIP"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mando Bluetooth: %@"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "TOCA O PULSA EL BOTÓN A PARA SALTAR"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Manette Bluetooth : %@"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "TOUCHEZ OU APPUYEZ SUR A POUR PASSER"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bluetooth-Controller: %@"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "タップまたはAボタンでスキップ"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bluetoothコントローラー: %@"
           }
         },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "TOQUE OU PRESSIONE O BOTÃO A PARA PULAR"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Controle Bluetooth: %@"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "TOQUE OU PRESSIONE O BOTÃO A PARA PULAR"
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Controle Bluetooth: %@"
           }
         }
       }
     },
-    "TOUCH / HELM" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "TOUCH / STEUER"
+    "Pair any Xbox, PlayStation, 8BitDo, or Switch Pro Bluetooth controller in system settings — it activates automatically.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pair any Xbox, PlayStation, 8BitDo, or Switch Pro Bluetooth controller in system settings — it activates automatically."
           }
         },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "TOUCH / HELM"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Empareja cualquier mando Bluetooth de Xbox, PlayStation, 8BitDo o Switch Pro en los ajustes del sistema; se activa automáticamente."
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "TÁCTIL / TIMÓN"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jumelez une manette Bluetooth Xbox, PlayStation, 8BitDo ou Switch Pro dans les réglages système — elle s'active automatiquement."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "TACTILE / BARRE"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kopple einen Xbox-, PlayStation-, 8BitDo- oder Switch-Pro-Bluetooth-Controller in den Systemeinstellungen – er wird automatisch aktiv."
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "タッチ / 舵"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xbox・PlayStation・8BitDo・Switch ProなどのBluetoothコントローラーをシステム設定でペアリングすると自動で有効になります。"
           }
         },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "TOQUE / LEME"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Emparelhe qualquer controle Bluetooth Xbox, PlayStation, 8BitDo ou Switch Pro nos ajustes do sistema — ele ativa automaticamente."
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "TOQUE / LEME"
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Emparelhe qualquer controle Bluetooth Xbox, PlayStation, 8BitDo ou Switch Pro nos ajustes do sistema — ele ativa automaticamente."
           }
         }
       }
     },
-    "W" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "W"
+    "Captain Mode (Narrow Barrels)": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Captain Mode (Narrow Barrels)"
           }
         },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "W"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modo Capitán (Barriles estrechos)"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "O"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mode Capitaine (Tonneaux étroits)"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "V"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kapitänsmodus (Schmale Fässer)"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "波"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "船長モード（狭い水樽）"
           }
         },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "O"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modo Capitão (Barris estreitos)"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "O"
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modo Capitão (Barris estreitos)"
           }
         }
       }
     },
-    "W%lld • %lld LEFT (%lld PTS)" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "W%lld • %lld ÜBRIG (%lld PKT)"
+    "Mute Sound": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mute Sound"
           }
         },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "W%lld • %lld LEFT (%lld PTS)"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Silenciar sonido"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "O%lld • %lld REST. (%lld PTS)"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couper le son"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "V%lld • %lld REST. (%lld PTS)"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ton stummschalten"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "波%lld • 残り%lld (%lld点)"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "サウンドをミュート"
           }
         },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "O%lld • %lld REST. (%lld PTS)"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Silenciar som"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "O%lld • %lld REST. (%lld PTS)"
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Silenciar som"
           }
         }
       }
     },
-    "WAVE" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "WELLE"
+    "Resume Voyage": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resume Voyage"
           }
         },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "WAVE"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reanudar travesía"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "OLEADA"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reprendre la traversée"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "VAGUE"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fahrt fortsetzen"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ウェーブ"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "航海を再開"
           }
         },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ONDA"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Retomar viagem"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ONDA"
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Retomar viagem"
           }
         }
       }
     },
-    "WAVE %lld — FASTER BROADSIDE!" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "WELLE %lld — SCHNELLERE BREITSEITE!"
+    "Pause Voyage": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pause Voyage"
           }
         },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "WAVE %lld — FASTER BROADSIDE!"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pausar travesía"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "OLEADA %lld — ¡ANDANADA MÁS RÁPIDA!"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mettre en pause"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "VAGUE %lld — BORDÉE PLUS RAPIDE !"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fahrt pausieren"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ウェーブ %lld — 砲撃が加速！"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "航海を一時停止"
           }
         },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ONDA %lld — RAJADA MAIS RÁPIDA!"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pausar viagem"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ONDA %lld — RAJADA MAIS RÁPIDA!"
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pausar viagem"
           }
         }
       }
     },
-    "WHOA!" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "WHOA!"
+    "Done": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Done"
           }
         },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "WHOA!"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Listo"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "¡UY!"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Terminé"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "OUH LÀ !"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fertig"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "うわっ！"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "完了"
           }
         },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "OPA!"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Concluído"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "OPA!"
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Concluído"
           }
         }
       }
     },
-    "YOWCH!" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "AUTSCH!"
+    "Leaderboards": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leaderboards"
           }
         },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "YOWCH!"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clasificación"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "¡AY!"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Classements"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "AÏE !"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bestenlisten"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "アチッ！"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ランキング"
           }
         },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "AI!"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Classificação"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "AI!"
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Classificação"
+          }
+        }
+      }
+    },
+    "TOP 5 HIGH SCORES": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TOP 5 HIGH SCORES"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TOP 5 RÉCORDS"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TOP 5 RECORDS"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TOP 5 HIGHSCORES"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "トップ5ハイスコア"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TOP 5 RECORDES"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TOP 5 RECORDES"
+          }
+        }
+      }
+    },
+    "BLUETOOTH PAD": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BLUETOOTH PAD"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MANDO BT"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MANETTE BT"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BT-GAMEPAD"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BTパッド"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CONTROLE BT"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CONTROLE BT"
+          }
+        }
+      }
+    },
+    "SIRI REMOTE": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SIRI REMOTE"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SIRI REMOTE"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SIRI REMOTE"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SIRI REMOTE"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SIRI REMOTE"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SIRI REMOTE"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SIRI REMOTE"
+          }
+        }
+      }
+    },
+    "KEYBOARD / MOUSE": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "KEYBOARD / MOUSE"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TECLADO / RATÓN"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CLAVIER / SOURIS"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TASTATUR / MAUS"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "キーボード / マウス"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TECLADO / MOUSE"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TECLADO / MOUSE"
+          }
+        }
+      }
+    },
+    "TOUCH / HELM": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TOUCH / HELM"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TÁCTIL / TIMÓN"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TACTILE / BARRE"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TOUCH / STEUER"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "タッチ / 舵"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TOQUE / LEME"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TOQUE / LEME"
+          }
+        }
+      }
+    },
+    "W%lld • %lld LEFT (%lld PTS)": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "W%lld • %lld LEFT (%lld PTS)"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O%lld • %lld REST. (%lld PTS)"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "V%lld • %lld REST. (%lld PTS)"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "W%lld • %lld ÜBRIG (%lld PKT)"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "波%lld • 残り%lld (%lld点)"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O%lld • %lld REST. (%lld PTS)"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O%lld • %lld REST. (%lld PTS)"
+          }
+        }
+      }
+    },
+    "CAPTAIN MODE: NARROW BARRELS": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CAPTAIN MODE: NARROW BARRELS"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MODO CAPITÁN: BARRILES ESTRECHOS"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MODE CAPITAINE : TONNEAUX ÉTROITS"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "KAPITÄNSMODUS: SCHMALE FÄSSER"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "船長モード：狭い水樽"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MODO CAPITÃO: BARRIS ESTREITOS"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MODO CAPITÃO: BARRIS ESTREITOS"
+          }
+        }
+      }
+    },
+    "SAILOR MODE: STANDARD BARRELS": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SAILOR MODE: STANDARD BARRELS"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MODO MARINERO: BARRILES NORMALES"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MODE MATELOT : TONNEAUX NORMAUX"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MATROSENMODUS: NORMALE FÄSSER"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "水兵モード：標準の水樽"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MODO MARUJO: BARRIS PADRÃO"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MODO MARUJO: BARRIS PADRÃO"
+          }
+        }
+      }
+    },
+    "WAVE %lld — FASTER BROADSIDE!": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WAVE %lld — FASTER BROADSIDE!"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OLEADA %lld — ¡ANDANADA MÁS RÁPIDA!"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "VAGUE %lld — BORDÉE PLUS RAPIDE !"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WELLE %lld — SCHNELLERE BREITSEITE!"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ウェーブ %lld — 砲撃が加速！"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ONDA %lld — RAJADA MAIS RÁPIDA!"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ONDA %lld — RAJADA MAIS RÁPIDA!"
+          }
+        }
+      }
+    },
+    "MAX SPEED WAVE CLEARED!": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MAX SPEED WAVE CLEARED!"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¡OLEADA A VELOCIDAD MÁXIMA SUPERADA!"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "VAGUE VITESSE MAX TERMINÉE !"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MAXIMALGESCHWINDIGKEIT GEMEISTERT!"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最高速ウェーブをクリア！"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ONDA DE VELOCIDADE MÁXIMA CONCLUÍDA!"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ONDA DE VELOCIDADE MÁXIMA CONCLUÍDA!"
+          }
+        }
+      }
+    },
+    "EXTRA WATER BARREL EARNED!": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "EXTRA WATER BARREL EARNED!"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¡BARRIL DE AGUA EXTRA GANADO!"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TONNEAU D'EAU BONUS GAGNÉ !"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "EXTRA-WASSERFASS ERHALTEN!"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ボーナス水樽を獲得！"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BARRIL DE ÁGUA EXTRA CONQUISTADO!"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BARRIL DE ÁGUA EXTRA CONQUISTADO!"
+          }
+        }
+      }
+    },
+    "MASTER GUNNER RANK! (3,000 PTS)": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MASTER GUNNER RANK! (3,000 PTS)"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¡RANGO MAESTRO ARTILLERO! (3.000 PTS)"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RANG MAÎTRE CANONNIER ! (3 000 PTS)"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RANG MEISTERKANONIER! (3.000 PKT)"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "マスター砲手ランク達成！(3,000点)"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PATENTE MESTRE ARTILHEIRO! (3.000 PTS)"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PATENTE MESTRE ARTILHEIRO! (3.000 PTS)"
+          }
+        }
+      }
+    },
+    "10,000 PTS! CAPTAIN BLACKPOWDER IS SHOCKED!": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "10,000 PTS! CAPTAIN BLACKPOWDER IS SHOCKED!"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¡10.000 PTS! ¡EL CAPITÁN PÓLVORA ESTÁ EN SHOCK!"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "10 000 PTS ! LE CAPITAINE EST STUPÉFAIT !"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "10.000 PKT! KÄPT'N SCHWARZPULVER IST SCHOCKIERT!"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "10,000点！黒火薬船長もびっくり！"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "10.000 PTS! O CAPITÃO PÓLVORA ESTÁ CHOCADO!"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "10.000 PTS! O CAPITÃO PÓLVORA ESTÁ CHOCADO!"
+          }
+        }
+      }
+    },
+    "INTERMISSION": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "INTERMISSION"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "INTERMEDIO"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ENTRACTE"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ZWISCHENSPIEL"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "幕間劇"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "INTERLÚDIO"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "INTERLÚDIO"
+          }
+        }
+      }
+    },
+    "INTERMISSION — ACT I: THE GIANT CANNONBALL": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "INTERMISSION — ACT I: THE GIANT CANNONBALL"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "INTERMEDIO — ACTO I: LA BALA GIGANTE"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ENTRACTE — ACTE I : LE BOULET GÉANT"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ZWISCHENSPIEL — AKT I: DIE RIESENKUGEL"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "幕間劇 — 第一幕：巨大砲弾"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "INTERLÚDIO — ATO I: A BALA GIGANTE"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "INTERLÚDIO — ATO I: A BALA GIGANTE"
+          }
+        }
+      }
+    },
+    "INTERMISSION — ACT II: GEYSER BACKFIRE": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "INTERMISSION — ACT II: GEYSER BACKFIRE"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "INTERMEDIO — ACTO II: ¡GÉISER SORPRESA!"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ENTRACTE — ACTE II : GEYSER RETOUR DE FLAMME"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ZWISCHENSPIEL — AKT II: GEYSIR-RÜCKSCHLAG"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "幕間劇 — 第二幕：水柱の逆襲"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "INTERLÚDIO — ATO II: GÊISER SURPRESA"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "INTERLÚDIO — ATO II: GÊISER SURPRESA"
+          }
+        }
+      }
+    },
+    "INTERMISSION — ACT III: HOT FOOT!": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "INTERMISSION — ACT III: HOT FOOT!"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "INTERMEDIO — ACTO III: ¡PIES ARDIENDO!"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ENTRACTE — ACTE III : CHAUD AUX PIEDS !"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ZWISCHENSPIEL — AKT III: HEISSE SOHLEN!"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "幕間劇 — 第三幕：アチチ足！"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "INTERLÚDIO — ATO III: PÉ QUENTE!"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "INTERLÚDIO — ATO III: PÉ QUENTE!"
+          }
+        }
+      }
+    },
+    "PRESS REMOTE CLICK OR BUTTON A TO SKIP": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PRESS REMOTE CLICK OR BUTTON A TO SKIP"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PULSA EL MANDO O BOTÓN A PARA SALTAR"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "APPUYEZ SUR LA TÉLÉCOMMANDE OU A POUR PASSER"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DRÜCKE REMOTE ODER TASTE A ZUM ÜBERSPRINGEN"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "リモコンまたはAボタンでスキップ"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PRESSIONE O CONTROLE OU BOTÃO A PARA PULAR"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PRESSIONE O CONTROLE OU BOTÃO A PARA PULAR"
+          }
+        }
+      }
+    },
+    "CLICK, PRESS SPACE, OR BUTTON A TO SKIP": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CLICK, PRESS SPACE, OR BUTTON A TO SKIP"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HAZ CLIC, PULSA ESPACIO O A PARA SALTAR"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CLIQUEZ, ESPACE OU BOUTON A POUR PASSER"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "KLICK, LEERTASTE ODER A ZUM ÜBERSPRINGEN"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "クリック・スペース・Aボタンでスキップ"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CLIQUE, ESPAÇO OU BOTÃO A PARA PULAR"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CLIQUE, ESPAÇO OU BOTÃO A PARA PULAR"
+          }
+        }
+      }
+    },
+    "TAP OR PRESS BUTTON A TO SKIP": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TAP OR PRESS BUTTON A TO SKIP"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TOCA O PULSA EL BOTÓN A PARA SALTAR"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TOUCHEZ OU APPUYEZ SUR A POUR PASSER"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TIPPE ODER DRÜCKE TASTE A ZUM ÜBERSPRINGEN"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "タップまたはAボタンでスキップ"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TOQUE OU PRESSIONE O BOTÃO A PARA PULAR"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TOQUE OU PRESSIONE O BOTÃO A PARA PULAR"
+          }
+        }
+      }
+    },
+    "HAR HAR!": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HAR HAR!"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¡JA, JA!"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HAR HAR !"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HAR HAR!"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ガハハ！"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RÁ RÁ!"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RÁ RÁ!"
+          }
+        }
+      }
+    },
+    "ABANDON SHIP!": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ABANDON SHIP!"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¡ABANDONEN EL BARCO!"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ABANDONNEZ LE NAVIRE !"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ALLE VON BORD!"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "総員退艦！"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ABANDONAR O NAVIO!"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ABANDONAR O NAVIO!"
+          }
+        }
+      }
+    },
+    "WHOA!": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WHOA!"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¡UY!"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OUH LÀ !"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WHOA!"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "うわっ！"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OPA!"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OPA!"
+          }
+        }
+      }
+    },
+    "GLUB GLUB!": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GLUB GLUB!"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¡GLUB, GLUB!"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GLOUGLOU !"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GLUCK GLUCK!"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ゴボゴボ！"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GLUB GLUB!"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GLUB GLUB!"
+          }
+        }
+      }
+    },
+    "YOWCH!": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "YOWCH!"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¡AY!"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AÏE !"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AUTSCH!"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アチッ！"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AI!"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AI!"
+          }
+        }
+      }
+    },
+    "HOT! HOT! HOT!": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HOT! HOT! HOT!"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¡QUEMA! ¡QUEMA!"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CHAUD ! CHAUD !"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HEISS! HEISS!"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アチチチッ！"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "QUENTE! QUENTE!"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "QUENTE! QUENTE!"
+          }
+        }
+      }
+    },
+    "AAAHH...": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AAAHH..."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AAAHH..."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AAAHH..."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AAAHH..."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ふぅ〜…"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AAAHH..."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AAAHH..."
           }
         }
       }
     }
-  },
-  "version" : "1.0"
+  }
 }

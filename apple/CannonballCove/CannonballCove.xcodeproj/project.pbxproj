@@ -13,6 +13,7 @@
 		AA0000040000000000000001 /* SoundEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000040000000000000001 /* SoundEngine.swift */; };
 		AA0000050000000000000001 /* InputController.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000050000000000000001 /* InputController.swift */; };
 		AA0000060000000000000001 /* CannonballScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000060000000000000001 /* CannonballScene.swift */; };
+		AA0000070000000000000001 /* GameCenterManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000070000000000000001 /* GameCenterManager.swift */; };
 		AA0000110000000000000001 /* bg_cannonball_cove_landscape.jpg in Resources */ = {isa = PBXBuildFile; fileRef = BB0000110000000000000001 /* bg_cannonball_cove_landscape.jpg */; };
 		AA0000120000000000000001 /* bg_cannonball_cove_portrait.jpg in Resources */ = {isa = PBXBuildFile; fileRef = BB0000120000000000000001 /* bg_cannonball_cove_portrait.jpg */; };
 		AA0000130000000000000001 /* sprite_captain.png in Resources */ = {isa = PBXBuildFile; fileRef = BB0000130000000000000001 /* sprite_captain.png */; };
@@ -30,6 +31,7 @@
 		BB0000040000000000000001 /* SoundEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundEngine.swift; sourceTree = "<group>"; };
 		BB0000050000000000000001 /* InputController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InputController.swift; sourceTree = "<group>"; };
 		BB0000060000000000000001 /* CannonballScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CannonballScene.swift; sourceTree = "<group>"; };
+		BB0000070000000000000001 /* GameCenterManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameCenterManager.swift; sourceTree = "<group>"; };
 		BB0000110000000000000001 /* bg_cannonball_cove_landscape.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = bg_cannonball_cove_landscape.jpg; sourceTree = "<group>"; };
 		BB0000120000000000000001 /* bg_cannonball_cove_portrait.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = bg_cannonball_cove_portrait.jpg; sourceTree = "<group>"; };
 		BB0000130000000000000001 /* sprite_captain.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = sprite_captain.png; sourceTree = "<group>"; };
@@ -68,6 +70,7 @@
 				BB0000040000000000000001 /* SoundEngine.swift */,
 				BB0000050000000000000001 /* InputController.swift */,
 				BB0000060000000000000001 /* CannonballScene.swift */,
+				BB0000070000000000000001 /* GameCenterManager.swift */,
 			);
 			path = Sources;
 			sourceTree = "<group>";
@@ -176,6 +179,7 @@
 				AA0000040000000000000001 /* SoundEngine.swift in Sources */,
 				AA0000050000000000000001 /* InputController.swift in Sources */,
 				AA0000060000000000000001 /* CannonballScene.swift in Sources */,
+				AA0000070000000000000001 /* GameCenterManager.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

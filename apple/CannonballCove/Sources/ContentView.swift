@@ -3,6 +3,7 @@ import SpriteKit
 
 struct ContentView: View {
     @ObservedObject var model: GameModel
+    @ObservedObject private var gameCenter = GameCenterManager.shared
     @State private var scene: CannonballScene?
     @State private var showSettingsSheet = false
 
@@ -343,6 +344,10 @@ struct ContentView: View {
                     statPill(label: String(localized: "DOUSED"), value: model.totalCaught.formatted(), accent: .cyan)
                     statPill(label: String(localized: "WAVE"), value: "\(model.maxWaveReached)", accent: .white)
                 }
+
+                if !model.topScores.isEmpty {
+                    topScoresBoard
+                }
             } else {
                 Text("Douse Captain Blackpowder's flaming cannonballs with your water barrels! Earn a barrel back every 1,000 pts.")
                     .font(.subheadline)
@@ -367,6 +372,26 @@ struct ContentView: View {
             #if !os(tvOS)
             .buttonStyle(.plain)
             #endif
+
+            if !model.topScores.isEmpty {
+                topScoresBoard
+            }
+
+            if gameCenter.isAuthenticated {
+                Button {
+                    gameCenter.showLeaderboards()
+                } label: {
+                    Label(String(localized: "Leaderboards"), systemImage: "trophy.fill")
+                        .font(.subheadline.weight(.bold))
+                        .foregroundStyle(gold)
+                        .padding(.horizontal, 18)
+                        .padding(.vertical, 8)
+                        .background(Color.white.opacity(0.08), in: RoundedRectangle(cornerRadius: 10))
+                }
+                #if !os(tvOS)
+                .buttonStyle(.plain)
+                #endif
+            }
         }
         .padding(22)
         .frame(maxWidth: 380)
@@ -419,6 +444,21 @@ struct ContentView: View {
             }
             .padding(.horizontal, 8)
 
+            if !model.topScores.isEmpty {
+                topScoresBoard
+            }
+
+            if gameCenter.isAuthenticated {
+                Button {
+                    showSettingsSheet = false
+                    gameCenter.showLeaderboards()
+                } label: {
+                    Label(String(localized: "Leaderboards"), systemImage: "trophy.fill")
+                }
+                .buttonStyle(.bordered)
+                .tint(gold)
+            }
+
             if model.phase == .playing || model.phase == .paused {
                 Button(model.phase == .paused ? String(localized: "Resume Voyage") : String(localized: "Pause Voyage")) {
                     showSettingsSheet = false
@@ -433,5 +473,47 @@ struct ContentView: View {
         }
         .padding(24)
         .frame(minWidth: 300)
+    }
+
+    // MARK: - Top 5 Personal High Scores Board
+
+    private var topScoresBoard: some View {
+        VStack(spacing: 5) {
+            Text(String(localized: "TOP 5 HIGH SCORES"))
+                .font(.system(size: 10, weight: .black))
+                .foregroundStyle(gold)
+                .tracking(1.1)
+
+            ForEach(Array(model.topScores.enumerated()), id: \.element.id) { idx, entry in
+                HStack(spacing: 8) {
+                    Text("#\(idx + 1)")
+                        .font(.system(size: 11, weight: .black).monospacedDigit())
+                        .foregroundStyle(idx == 0 ? gold : muted)
+                        .frame(width: 24, alignment: .leading)
+
+                    Text(entry.score.formatted())
+                        .font(.system(size: 13, weight: .heavy).monospacedDigit())
+                        .foregroundStyle(.white)
+
+                    Spacer()
+
+                    Text("\(String(localized: "W"))\(entry.wave)")
+                        .font(.system(size: 10, weight: .bold).monospacedDigit())
+                        .foregroundStyle(muted)
+
+                    Text(entry.captainMode ? String(localized: "CAPTAIN") : String(localized: "SAILOR"))
+                        .font(.system(size: 9, weight: .black))
+                        .foregroundStyle(entry.captainMode ? .red : .green)
+                        .lineLimit(1)
+                        .minimumScaleFactor(0.75)
+                }
+                .padding(.horizontal, 10)
+                .padding(.vertical, 4)
+                .background(Color.black.opacity(0.38), in: RoundedRectangle(cornerRadius: 7))
+            }
+        }
+        .padding(10)
+        .background(Color.black.opacity(0.28), in: RoundedRectangle(cornerRadius: 12))
+        .overlay(RoundedRectangle(cornerRadius: 12).stroke(gold.opacity(0.18), lineWidth: 1))
     }
 }

@@ -8,6 +8,9 @@ struct CannonballCoveApp: App {
         WindowGroup {
             ContentView(model: model)
                 .preferredColorScheme(.dark)
+                .onAppear {
+                    GameCenterManager.shared.authenticate()
+                }
         }
         #if os(macOS)
         .defaultSize(width: 1060, height: 780)
