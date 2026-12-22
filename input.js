@@ -1,33 +1,24 @@
 /**
- * Unified Input Manager for KABOOM!
+ * Unified Input Manager for CANNONBALL COVE
  * Supports:
  * 1. Bluetooth Controllers (Gamepad API with analog stick, D-pad, triggers, rumble)
- *    + Web Bluetooth BLE scanner for custom BLE rotary/paddle controllers
+ *    + Web Bluetooth BLE scanner for custom BLE rotary/helm controllers
  * 2. Keyboard (ArrowLeft/Right, A/D, Space/Enter, P/Esc, M)
- * 3. On-Screen Controls (Atari Paddle Slider, Left/Right Arcade Buttons, Launch Button)
+ * 3. On-Screen Controls (Helm Slider, Left/Right Deck Buttons, Launch Button)
  * 4. Direct Mouse / Touch drag on the game canvas
  */
-class KaboomInput {
+class CannonballInput {
   constructor(canvas, callbacks) {
     this.canvas = canvas;
-    this.callbacks = callbacks; // { onAction, onPause, onMuteToggle }
+    this.callbacks = callbacks;
 
-    // Normalized bucket position [0..1]
     this.targetNorm = 0.5;
-    this.mode = "keyboard"; // "keyboard" | "mouse" | "touch" | "slider" | "gamepad" | "ble"
+    this.mode = "keyboard";
 
-    // Keyboard state
     this.keys = { left: false, right: false, boost: false };
-
-    // On-screen button state
-    this.btnLeft = false;
-    this.btnRight = false;
-
-    // Mouse control option
     this.mouseControlEnabled = true;
 
-    // Bluetooth Gamepad settings & state
-    this.gpMode = "velocity"; // "velocity" | "paddle"
+    this.gpMode = "velocity";
     this.gpSensitivity = 1.0;
     this.connectedGamepadIndex = null;
     this.connectedGamepadName = "";
@@ -35,21 +26,16 @@ class KaboomInput {
     this.prevPauseBtn = false;
     this.lastAxisValue = 0;
 
-    // Web Bluetooth (BLE) state
     this.bleDevice = null;
     this.bleCharacteristic = null;
 
-    // DOM Elements
     this.elPaddleTrack = document.getElementById("paddle-track");
     this.elPaddleThumb = document.getElementById("paddle-thumb");
-    this.elBtnLeft = document.getElementById("btn-left");
-    this.elBtnRight = document.getElementById("btn-right");
     this.elBtnAction = document.getElementById("btn-action");
     this.elActivePill = document.getElementById("active-input-pill");
     this.elBtBtn = document.getElementById("btn-bluetooth");
     this.elBtStatusText = document.getElementById("bt-status-text");
 
-    // Modal DOM Elements
     this.elGpIndicator = document.getElementById("gamepad-indicator");
     this.elGpDesc = document.getElementById("gamepad-status-desc");
     this.elGpTelemetry = document.getElementById("gamepad-telemetry");
@@ -77,7 +63,6 @@ class KaboomInput {
   _bindKeyboard() {
     window.addEventListener("keydown", (e) => {
       if (["ArrowLeft", "ArrowRight", "Space", " "].includes(e.key) || e.code === "Space") {
-        // Allow typing in inputs if any, otherwise prevent page scroll
         if (document.activeElement && ["INPUT", "SELECT"].includes(document.activeElement.tagName)) {
           return;
         }
@@ -121,7 +106,7 @@ class KaboomInput {
       if (e.pointerType === "mouse") {
         if (!this.mouseControlEnabled) return;
         this.targetNorm = mapClientXToNorm(e.clientX);
-        this.setModeLabel("mouse", "MOUSE PADDLE");
+        this.setModeLabel("mouse", "MOUSE HELM");
       } else if (draggingTouch) {
         this.targetNorm = mapClientXToNorm(e.clientX);
         this.setModeLabel("touch", "TOUCH DRAG");
@@ -136,7 +121,6 @@ class KaboomInput {
         this.targetNorm = mapClientXToNorm(e.clientX);
         this.setModeLabel("touch", "TOUCH DRAG");
       } else {
-        // Clicking canvas launches wave if waiting
         this.callbacks.onCanvasClick?.();
       }
     });
@@ -149,14 +133,13 @@ class KaboomInput {
   }
 
   _bindOnScreenControls() {
-    // Atari-style Paddle Slider
     let sliderActive = false;
     const updateSlider = (clientX) => {
       const rect = this.elPaddleTrack.getBoundingClientRect();
       if (rect.width <= 0) return;
       const norm = Math.max(0, Math.min(1, (clientX - rect.left) / rect.width));
       this.targetNorm = norm;
-      this.setModeLabel("slider", "ON-SCREEN PADDLE");
+      this.setModeLabel("slider", "ON-SCREEN HELM");
     };
 
     this.elPaddleTrack.addEventListener("pointerdown", (e) => {
@@ -177,40 +160,16 @@ class KaboomInput {
     this.elPaddleTrack.addEventListener("pointerup", stopSlider);
     this.elPaddleTrack.addEventListener("pointercancel", stopSlider);
 
-    // On-screen Left / Right hold buttons
-    const bindHoldBtn = (el, side) => {
-      const down = (e) => {
-        e.preventDefault();
-        this.callbacks.onUnlockAudio?.();
-        el.classList.add("pressed");
-        if (side === "left") this.btnLeft = true;
-        else this.btnRight = true;
-        this.setModeLabel("onscreen", "ON-SCREEN BUTTONS");
-      };
-      const up = () => {
-        el.classList.remove("pressed");
-        if (side === "left") this.btnLeft = false;
-        else this.btnRight = false;
-      };
-      el.addEventListener("pointerdown", down);
-      el.addEventListener("pointerup", up);
-      el.addEventListener("pointerleave", up);
-      el.addEventListener("pointercancel", up);
-    };
-
-    bindHoldBtn(this.elBtnLeft, "left");
-    bindHoldBtn(this.elBtnRight, "right");
-
-    this.elBtnAction.addEventListener("pointerdown", (e) => {
+    this.elBtnAction?.addEventListener("pointerdown", (e) => {
       e.preventDefault();
       this.callbacks.onUnlockAudio?.();
       this.elBtnAction.classList.add("pressed");
       this.callbacks.onAction?.();
     });
-    const releaseAction = () => this.elBtnAction.classList.remove("pressed");
-    this.elBtnAction.addEventListener("pointerup", releaseAction);
-    this.elBtnAction.addEventListener("pointerleave", releaseAction);
-    this.elBtnAction.addEventListener("pointercancel", releaseAction);
+    const releaseAction = () => this.elBtnAction?.classList.remove("pressed");
+    this.elBtnAction?.addEventListener("pointerup", releaseAction);
+    this.elBtnAction?.addEventListener("pointerleave", releaseAction);
+    this.elBtnAction?.addEventListener("pointercancel", releaseAction);
   }
 
   _bindGamepadEvents() {
@@ -258,7 +217,7 @@ class KaboomInput {
     }
     if (this.elGpDesc) {
       this.elGpDesc.textContent = hasGp
-        ? "Bluetooth controller active! Use Left Stick, Right Stick, D-Pad, or Triggers to move buckets, and A/Cross/Start to launch."
+        ? "Bluetooth controller active! Use Left Stick, Right Stick, D-Pad, or Triggers to move barrels, and A/Cross/Start to launch."
         : "Pair your Bluetooth controller in your device's Bluetooth settings, then press any button or move a stick to activate it instantly.";
     }
 
@@ -289,7 +248,6 @@ class KaboomInput {
       this.mouseControlEnabled = mouseToggle.checked;
     });
 
-    // Optional Web Bluetooth BLE connection for custom BLE dials/controllers
     this.elBtnBleScan?.addEventListener("click", async () => {
       if (!navigator.bluetooth) {
         if (this.elBleDesc) {
@@ -303,7 +261,7 @@ class KaboomInput {
         const device = await navigator.bluetooth.requestDevice({
           acceptAllDevices: true,
           optionalServices: [
-            "00001812-0000-1000-8000-00805f9b34fb", // HID over GATT
+            "00001812-0000-1000-8000-00805f9b34fb",
             "battery_service",
             "generic_access",
           ],
@@ -321,7 +279,6 @@ class KaboomInput {
           this.elBleDesc.textContent = `Connected to ${device.name || "Bluetooth LE Device"}. Listening for controller input.`;
         }
 
-        // Try subscribing to any notify characteristic if available (for custom BLE rotary encoders)
         try {
           const services = await server.getPrimaryServices();
           for (const svc of services) {
@@ -334,7 +291,7 @@ class KaboomInput {
                   if (dv && dv.byteLength > 0) {
                     const byteVal = dv.getUint8(0);
                     this.targetNorm = Math.max(0, Math.min(1, byteVal / 255));
-                    this.setModeLabel("ble", `BLE: ${device.name || "PADDLE"}`);
+                    this.setModeLabel("ble", `BLE: ${device.name || "HELM"}`);
                   }
                 });
                 this.bleCharacteristic = ch;
@@ -344,7 +301,7 @@ class KaboomInput {
             if (this.bleCharacteristic) break;
           }
         } catch {
-          // Standard BLE devices without open notify services still stay connected gracefully
+          // Graceful fallback if device has no open notify service
         }
 
         this._refreshBluetoothUI();
@@ -368,9 +325,6 @@ class KaboomInput {
     });
   }
 
-  /**
-   * Trigger subtle controller rumble on supported Bluetooth gamepads
-   */
   rumble(strong = 0.4, weak = 0.2, durationMs = 120) {
     if (this.connectedGamepadIndex === null || !navigator.getGamepads) return;
     const gp = navigator.getGamepads()[this.connectedGamepadIndex];
@@ -387,14 +341,9 @@ class KaboomInput {
     }
   }
 
-  /**
-   * Called once per animation frame with delta time in seconds.
-   * Returns updated normalized horizontal bucket position [0..1].
-   */
   update(dt, currentNorm) {
     let norm = currentNorm;
 
-    // 1. Poll Bluetooth Gamepads
     if (navigator.getGamepads) {
       const pads = navigator.getGamepads();
       let gp = this.connectedGamepadIndex !== null ? pads[this.connectedGamepadIndex] : null;
@@ -409,7 +358,6 @@ class KaboomInput {
       }
 
       if (gp) {
-        // Combine Left Stick X, Right Stick X, D-Pad Left/Right, and L2/R2 Triggers
         const deadzone = 0.14;
         let axis = 0;
         const lx = gp.axes[0] || 0;
@@ -417,11 +365,9 @@ class KaboomInput {
         if (Math.abs(lx) > deadzone) axis = lx;
         else if (Math.abs(rx) > deadzone) axis = rx;
 
-        // D-pad buttons (standard mapping 14 = left, 15 = right)
         if (gp.buttons[14]?.pressed) axis = -1;
         else if (gp.buttons[15]?.pressed) axis = 1;
 
-        // L2 / R2 analog triggers (buttons 6 & 7)
         const l2 = gp.buttons[6]?.value || 0;
         const r2 = gp.buttons[7]?.value || 0;
         if (axis === 0 && (l2 > 0.1 || r2 > 0.1)) {
@@ -436,23 +382,19 @@ class KaboomInput {
         if (Math.abs(axis) > 0.01) {
           this.setModeLabel("gamepad", "BLUETOOTH GAMEPAD");
           if (this.gpMode === "paddle") {
-            // Direct 1:1 Atari Paddle mapping from stick position
-            const mapped = 0.5 + (axis * 0.52 * this.gpSensitivity);
+            const mapped = 0.5 + axis * 0.52 * this.gpSensitivity;
             this.targetNorm = Math.max(0, Math.min(1, mapped));
             norm = this.targetNorm;
           } else {
-            // Smooth high-responsiveness velocity mode
             const speed = 1.45 * this.gpSensitivity;
             norm = Math.max(0, Math.min(1, norm + axis * speed * dt));
             this.targetNorm = norm;
           }
         } else if (this.mode === "gamepad" && this.gpMode === "paddle") {
-          // Return gently to center only when in direct paddle stick mode
           this.targetNorm = 0.5;
           norm += (this.targetNorm - norm) * Math.min(1, dt * 18);
         }
 
-        // Action button (A/Cross = 0, B/Circle = 1, X = 2)
         const actionPressed = Boolean(gp.buttons[0]?.pressed || gp.buttons[1]?.pressed || gp.buttons[2]?.pressed);
         if (actionPressed && !this.prevActionBtn) {
           this.callbacks.onUnlockAudio?.();
@@ -460,7 +402,6 @@ class KaboomInput {
         }
         this.prevActionBtn = actionPressed;
 
-        // Pause button (Start/Options = 9)
         const pausePressed = Boolean(gp.buttons[9]?.pressed);
         if (pausePressed && !this.prevPauseBtn) {
           this.callbacks.onPause?.();
@@ -469,19 +410,16 @@ class KaboomInput {
       }
     }
 
-    // 2. Keyboard & On-Screen Directional Buttons
-    const moveDir = (this.keys.right || this.btnRight ? 1 : 0) - (this.keys.left || this.btnLeft ? 1 : 0);
+    const moveDir = (this.keys.right ? 1 : 0) - (this.keys.left ? 1 : 0);
     if (moveDir !== 0) {
       const speed = this.keys.boost ? 1.85 : 1.28;
       norm = Math.max(0, Math.min(1, norm + moveDir * speed * dt));
       this.targetNorm = norm;
     } else if (["mouse", "touch", "slider", "ble"].includes(this.mode)) {
-      // Crisp, near-instant paddle tracking with micro-smoothing
       const lerp = 1 - Math.exp(-36 * dt);
       norm += (this.targetNorm - norm) * lerp;
     }
 
-    // Sync the on-screen paddle thumb visual position
     if (this.elPaddleThumb && this.elPaddleTrack) {
       const trackW = this.elPaddleTrack.clientWidth;
       const thumbW = this.elPaddleThumb.clientWidth || 64;
@@ -495,4 +433,4 @@ class KaboomInput {
   }
 }
 
-window.KaboomInput = KaboomInput;
+window.CannonballInput = CannonballInput;

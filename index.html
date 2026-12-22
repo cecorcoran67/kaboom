@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>KABOOM! — Modern Atari 2600 Remake</title>
+  <title>CANNONBALL COVE — High Seas Arcade</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -11,12 +12,22 @@
     <!-- Top Header / HUD -->
     <header class="hud-bar">
       <div class="brand">
-        <div class="activision-stripes" aria-hidden="true">
-          <span></span><span></span><span></span><span></span>
+        <div class="nautical-crest" aria-hidden="true">
+          <svg viewBox="0 0 28 28" width="28" height="28" fill="none">
+            <circle cx="14" cy="14" r="12" fill="url(#crestGrad)" stroke="#fcd34d" stroke-width="1.5"/>
+            <path d="M14 6v14M10 10h8M8.5 16.5c0 3 2.5 5 5.5 5s5.5-2 5.5-5" stroke="#1c1208" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="14" cy="7" r="2" fill="#1c1208"/>
+            <defs>
+              <linearGradient id="crestGrad" x1="14" y1="2" x2="14" y2="26" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#fde047"/>
+                <stop offset="1" stop-color="#d97706"/>
+              </linearGradient>
+            </defs>
+          </svg>
         </div>
         <div class="brand-text">
-          <h1>KABOOM!</h1>
-          <span class="subtitle">MODERN EDITION</span>
+          <h1>CANNONBALL COVE</h1>
+          <span class="subtitle">HIGH SEAS ARCADE</span>
         </div>
       </div>
 
@@ -34,7 +45,7 @@
           <span class="stat-value" id="hud-wave">1</span>
         </div>
         <div class="stat-pill">
-          <span class="stat-label">BUCKETS</span>
+          <span class="stat-label">BARRELS</span>
           <span class="stat-value buckets-dots" id="hud-buckets">
             <i class="bucket-dot active"></i>
             <i class="bucket-dot active"></i>
@@ -44,9 +55,9 @@
       </div>
 
       <div class="hud-actions">
-        <button id="btn-difficulty" class="icon-btn" title="Toggle Atari Difficulty Switch (Normal vs Pro Narrow Buckets)">
+        <button id="btn-difficulty" class="icon-btn" title="Toggle Difficulty (Sailor Normal vs Captain Narrow Barrels)">
           <span class="badge-dot" id="diff-dot"></span>
-          <span id="diff-label">NORMAL</span>
+          <span id="diff-label">SAILOR</span>
         </button>
         <button id="btn-bluetooth" class="icon-btn" title="Bluetooth & Controller Settings">
           <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -83,56 +94,43 @@
         <!-- Start / Pause / Game Over Overlay -->
         <div class="overlay" id="game-overlay">
           <div class="overlay-card">
-            <div class="overlay-badge" id="overlay-badge">ATARI 2600 CLASSIC REIMAGINED</div>
-            <h2 id="overlay-title">KABOOM!</h2>
+            <div class="overlay-badge" id="overlay-badge">ALL HANDS ON DECK</div>
+            <h2 id="overlay-title">CANNONBALL COVE</h2>
             <p id="overlay-desc">
-              Catch the Mad Bomber's falling bombs with your water buckets before they hit the ground.
-              Score <strong>1,000 pts</strong> to earn a lost bucket back, <strong>3,000 pts</strong> for the Bucket Brigade badge, and <strong>10,000 pts</strong> to shock the Mad Bomber!
+              Douse Captain Blackpowder's flaming cannonballs with your water barrels before they blow the deck!
+              Score <strong>1,000 pts</strong> to earn a barrel back, <strong>3,000 pts</strong> for Master Gunner rank, and <strong>10,000 pts</strong> to shock the Captain!
             </p>
             <div class="overlay-stats hidden" id="overlay-stats">
               <div><span>FINAL SCORE</span><strong id="final-score">0</strong></div>
-              <div><span>BOMBS CAUGHT</span><strong id="final-caught">0</strong></div>
+              <div><span>SHOTS DOUSED</span><strong id="final-caught">0</strong></div>
               <div><span>MAX WAVE</span><strong id="final-wave">1</strong></div>
             </div>
             <div class="overlay-actions">
-              <button class="primary-btn" id="btn-start">PLAY NOW</button>
+              <button class="primary-btn" id="btn-start">SET SAIL</button>
               <button class="secondary-btn" id="btn-open-bt-from-overlay">CONNECT BLUETOOTH / CONTROLS</button>
             </div>
             <div class="controls-hint">
               <span><kbd>←</kbd><kbd>→</kbd> or <kbd>A</kbd><kbd>D</kbd> Move</span>
-              <span><kbd>SPACE</kbd> Drop / Launch</span>
+              <span><kbd>SPACE</kbd> Launch / Skip</span>
               <span>Mouse / Touch / Bluetooth Gamepad</span>
             </div>
           </div>
         </div>
 
-        <!-- Floating Toast Notifications (Extra Bucket, Bucket Brigade, etc.) -->
+        <!-- Floating Toast Notifications -->
         <div class="toast-container" id="toast-container" aria-live="polite"></div>
       </div>
     </main>
 
     <!-- On-Screen Controls Dock -->
-    <section class="controls-dock" aria-label="On-Screen Bucket Controls">
-      <div class="dock-left">
-        <button class="arcade-btn" id="btn-left" aria-label="Move Buckets Left">
-          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-            <polyline points="15 18 9 12 15 6"></polyline>
-          </svg>
-        </button>
-        <button class="arcade-btn" id="btn-right" aria-label="Move Buckets Right">
-          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-            <polyline points="9 18 15 12 9 6"></polyline>
-          </svg>
-        </button>
-      </div>
-
-      <!-- Atari Paddle-Style On-Screen Slider -->
+    <section class="controls-dock" aria-label="On-Screen Barrel Controls">
+      <!-- Helm / Paddle Slider -->
       <div class="paddle-track-wrap">
         <div class="paddle-track-label">
-          <span>PADDLE SLIDER</span>
+          <span>HELM SLIDER</span>
           <span class="active-input-pill" id="active-input-pill">INPUT: KEYBOARD / MOUSE</span>
         </div>
-        <div class="paddle-track" id="paddle-track" role="slider" aria-label="Bucket Horizontal Position" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" tabindex="0">
+        <div class="paddle-track" id="paddle-track" role="slider" aria-label="Barrel Horizontal Position" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" tabindex="0">
           <div class="paddle-track-glow"></div>
           <div class="paddle-thumb" id="paddle-thumb">
             <div class="thumb-grip"></div>
@@ -141,7 +139,7 @@
       </div>
 
       <div class="dock-right">
-        <button class="arcade-btn action-btn" id="btn-action" aria-label="Launch Wave or Pause">
+        <button class="arcade-btn action-btn" id="btn-action" aria-label="Launch Wave or Play">
           LAUNCH
         </button>
       </div>
@@ -180,7 +178,7 @@
             <label for="gp-mode">Gamepad Stick Mode</label>
             <select id="gp-mode">
               <option value="velocity">Smooth Velocity (Recommended)</option>
-              <option value="paddle">Direct Paddle Mapping (1:1)</option>
+              <option value="paddle">Direct Helm Mapping (1:1)</option>
             </select>
           </div>
           <div class="setting-row">
@@ -212,7 +210,7 @@
             <input type="range" id="audio-volume" min="0" max="100" step="5" value="75" />
           </div>
           <div class="setting-row checkbox-row">
-            <label for="mouse-control-toggle">Direct Mouse Movement on Playfield</label>
+            <label for="mouse-control-toggle">Direct Mouse Movement on Deck</label>
             <input type="checkbox" id="mouse-control-toggle" checked />
           </div>
         </div>
